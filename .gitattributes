@@ -1,0 +1,12 @@
+# Jednolite końce linii (LF) na macOS, Windows i Linux
+* text=auto eol=lf
+
+# Pliki binarne 
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary

@@ -1,0 +1,10 @@
+flask
+scikit-learn
+scikit-fuzzy
+scipy
+networkx
+pandas
+numpy
+psycopg[binary]
+python-dotenv
+pytest
