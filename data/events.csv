@@ -1,0 +1,41 @@
+id;tytul;kategoria;opis;dzien;godzina;cena_zl;miejsce;odleglosc_km;popularnosc
+1;Wieczór jazzowy w piwnicy;koncert;Koncert jazzowego tria: fortepian, kontrabas i perkusja. Standardy jazzowe i improwizacja w kameralnej piwnicy.;sob;20:00;40;Piwnica Pod Ratuszem;1.2;35
+2;Jazz na Rynku;koncert;Plenerowy koncert big bandu: swing, jazzowe standardy i saksofon solo.;sob;18:00;0;Rynek w Rzeszowie;0.5;80
+3;Saksofon i elektronika;koncert;Koncert saksofonu z elektroniką na żywo. Improwizacja, jazz i ambient.;nd;19:00;55;Klub Strefa Dźwięku;2.0;20
+4;Jam session w klubie;koncert;Otwarta jam session dla muzyków. Standardy jazzowe, improwizacja i wspólne granie do późna.;nd;21:00;10;Klub Muzyczny 3 Maja;1.0;25
+5;Gala jazzowa w Łańcucie;koncert;Gala jazzowa z gwiazdą wieczoru. Koncert big bandu i kwartetu w sali balowej.;sob;19:00;150;Zamek w Łańcucie;17.0;60
+6;Rock w hali;koncert;Koncert zespołów rockowych: gitary, perkusja i mocne brzmienie.;sob;20:00;70;Hala Podpromie;4.0;90
+7;Stand-up: nowy materiał;kabaret;Wieczór stand-upu: trzech komików i nowy materiał.;sob;21:00;45;Klub Kwadrat Rzeszów;1.5;75
+8;Poranny bieg w parku;sport;Bieg na 5 km w parku dla każdego. Pomiar czasu i ciepła herbata na mecie.;nd;09:00;0;Park Kultury i Wypoczynku Bulwary;3.0;50
+9;Warsztaty ceramiki;warsztaty;Warsztaty lepienia z gliny dla początkujących. Wszystkie materiały na miejscu.;nd;12:00;90;Pracownia Gliniana Zalesie;6.0;30
+10;Krótkie metraże;kino;Seans filmów krótkometrażowych i rozmowa z twórcami.;sob;17:00;20;Kino Zorza;2.0;40
+11;Gitarowy wieczór rockowy;koncert;Koncert lokalnych zespołów rockowych na żywo: mocne gitary, perkusja i energetyczne brzmienie.;sob;20:30;50;Klub Pod Palmą;2.2;65
+12;Akustyczne ballady przy świecach;koncert;Kameralny koncert akustyczny z gitarą i wokalem. Spokojne ballady i autorskie piosenki w małej sali.;nd;18:30;35;Piwnica Pod Ratuszem;1.2;40
+13;Filharmonia: klasyka filmowa;koncert;Koncert orkiestry symfonicznej z najpiękniejszymi tematami muzyki filmowej. Fortepian, smyczki i sekcja dęta.;sob;19:00;120;Filharmonia Podkarpacka;1.1;85
+14;Noc elektroniki i ambientu;koncert;Live act z syntezatorami analogowymi i wizualizacjami. Elektronika, ambient i transowe brzmienia do późna.;sob;22:00;45;Klub Strefa Dźwięku;2.0;45
+15;Blues nad Wisłokiem;koncert;Wieczorny koncert bluesowy w klubie nad rzeką. Gitary elektryczne, harmonijka ustna i klasyczne brzmienie.;nd;19:30;40;Przystań Muzyczna Bulwary;2.8;55
+16;Open mic stand-up;kabaret;Otwarta scena stand-upu dla początkujących i doświadczonych komików. Dużo śmiechu i świeże żarty z życia.;nd;20:00;20;Pub Kulturalny Rzeszów;0.8;60
+17;Wieczór improwizacji komediowej;kabaret;Teatr komediowy bez scenariusza, gdzie publiczność podaje tematy scenek. Szybki humor i świetna zabawa.;sob;19:30;40;Rzeszowskie Piwnice;0.3;55
+18;Gala kabaretowa w filharmonii;kabaret;Występ znanych grup kabaretowych z premierowym programem skeczy i piosenek satyrycznych.;nd;18:00;110;Filharmonia Podkarpacka;1.1;88
+19;Stand-up w Tyczynie;kabaret;Wyjazdowy wieczór stand-upu z dwójką komików i nowym programem. Kameralna sala i bliski kontakt z publicznością.;sob;20:00;50;Miejsko-Gminny Ośrodek Kultury w Tyczynie;9.5;35
+20;Nocny bieg nad Wisłokiem;sport;Rekreacyjny bieg na 10 km ścieżkami wzdłuż rzeki z czołówkami. Pomiar czasu, pamiątkowy medal i izotonik na mecie.;sob;21:00;30;Bulwary Rzeszowskie;2.5;70
+21;Poranna joga w parku;sport;Otwarte zajęcia jogi i rozciągania na trawie dla początkujących oraz zaawansowanych. Wystarczy zabrać własną matę.;sob;09:30;0;Park Jedności Polonii z Macierzą;1.4;55
+22;Rajd rowerowy do Tyczyna;sport;Wspólny rajd rowerowy na dystansie 25 km malowniczymi trasami wokół Rzeszowa. Spokojne tempo dla każdego i ognisko na zakończenie.;nd;10:00;15;Start: Most Zamkowy Rzeszów;1.8;65
+23;Amatorski turniej siatkówki;sport;Weekendowy turniej siatkówki drużyn mieszanych w hali sportowej. Zapisy zespołów i kibicowanie na trybunach.;sob;11:00;25;Hala Sportowa Uniwersytetu Rzeszowskiego;3.5;45
+24;Wspinaczka dla początkujących;sport;Trening wspinaczki na ściance pod okiem instruktora. Wypożyczenie uprzęży, podstawy asekuracji i bezpieczna zabawa.;nd;13:00;55;Ścianka Wspinaczkowa Staroniwa;4.8;40
+25;Marsz nordic walking w lesie;sport;Aktywny spacer z kijkami po leśnych ścieżkach w okolicach Głogowa Małopolskiego. Rozgrzewka, technika marszu i gorąca herbata.;nd;10:30;0;Rezerwat Bór k. Głogowa Małopolskiego;14.5;30
+26;Warsztaty fotografii ulicznej;warsztaty;Praktyczny spacer fotograficzny po centrum Rzeszowa dla początkujących. Kompozycja, światło dzienne i wspólne omawianie zdjęć.;sob;11:00;60;Rzeszowski Inkubator Kultury;0.6;35
+27;Warsztaty kuchni włoskiej;warsztaty;Wspólne gotowanie domowego makaronu, sosów i tiramisu pod okiem szefa kuchni. Wszystkie składniki i materiały na miejscu.;sob;15:00;130;Studio Kulinarne Nowe Miasto;3.2;60
+28;Malowanie akwarelą dla początkujących;warsztaty;Spokojne warsztaty malowania akwarelą: dobór kolorów, techniki mokre na mokre i własny obrazek do domu. Wszystkie materiały na miejscu.;nd;14:00;75;Dom Kultury na Baranówce;4.5;32
+29;Warsztaty parzenia kawy przelewowej;warsztaty;Poznaj metody alternatywnego parzenia kawy: drip, chemex i aeropress. Degustacja ziaren z małych palarni dla każdego.;sob;13:00;65;Palarnia Kawy Śródmieście;0.9;48
+30;Warsztaty linorytu i grafiki;warsztaty;Tworzenie własnych odbitek graficznych w technice linorytu dla początkujących. Narzędzia, farby i papier dostępne na miejscu.;nd;11:00;80;Pracownia Artystyczna Słocina;5.8;25
+31;Stolarstwo i rękodzieło z drewna;warsztaty;Jednodniowe warsztaty obróbki drewna w podmiejskiej stolarni w Boguchwale. Wykonasz własną deskę lub półkę z naturalnych materiałów.;sob;10:00;140;Stolarnia Rzemieślnicza w Boguchwale;8.5;28
+32;Kino plenerowe na dachu;kino;Wieczorny seans filmów europejskich na leżakach pod gwiazdami. Ciepłe koce, słuchawki i widok na centrum miasta.;sob;21:30;25;Taras Centrum Rzeszowa;0.7;78
+33;Przegląd filmów dokumentalnych;kino;Blok trzech filmów dokumentalnych o podróżach i ludziach z pasją. Po seansie krótka dyskusja z zaproszonym gościem.;nd;16:00;22;Kino Zorza;2.0;38
+34;Klasyka polskiego kina;kino;Specjalny seans odrestaurowanej komedii z lat siedemdziesiątych na dużym ekranie. Wprowadzenie filmoznawcy przed filmem.;nd;18:00;18;Wojewódzki Dom Kultury Rzeszów;1.6;42
+35;Wieczór filmów górskich;kino;Seans nagradzanych filmów krótkometrażowych o wspinaczce i wyprawach wysokogórskich oraz spotkanie z himalaistą.;sob;18:30;35;Kino Helios Powstańców Warszawy;3.8;68
+36;Maraton animacji i sci-fi;kino;Nocny maraton trzech filmów animowanych i science fiction w klimacie cyberpunku. Przerwy kawowe między seansami.;sob;22:00;40;Kino Zorza;2.0;52
+37;Niedziela z grami planszowymi;inne;Otwarte spotkanie dla fanów gier planszowych i karcianych: strategie, gry rodzinne i szybkie imprezówki. Ponad sto tytułów na miejscu.;nd;14:00;10;Klub Planszówkowy Centrum;0.9;72
+38;Spacer historyczny po Rzeszowie;inne;Zwiedzanie centrum z przewodnikiem: podziemia, zabytkowe kamienice i nieznane historie miasta. Trasa piesza dla każdego.;sob;14:00;0;Rynek w Rzeszowie;0.4;58
+39;Targi winyli i płyt CD;inne;Weekendowa giełda płyt winylowych, kaset i książek muzycznych. Wystawcy z całej Polski, odsłuch na miejscu i rzadkie wydania.;nd;11:00;0;Millenium Hall;2.4;66
+40;Nocna obserwacja gwiazd;inne;Wyjazdowe spotkanie astronomiczne z teleskopami z dala od świateł miasta w okolicach Czudca. Pokaz nieba, planet i gwiazdozbiorów.;sob;21:30;30;Polana Widokowa w Czudcu;19.5;44

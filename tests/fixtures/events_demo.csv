@@ -1,0 +1,11 @@
+id;tytul;kategoria;opis;dzien;godzina;cena_zl;miejsce;odleglosc_km;popularnosc
+1;Wieczór jazzowy w piwnicy;koncert;Koncert jazzowego tria: fortepian, kontrabas i perkusja. Standardy jazzowe i improwizacja w kameralnej piwnicy.;sob;20:00;40;Piwnica Pod Ratuszem;1.2;35
+2;Jazz na Rynku;koncert;Plenerowy koncert big bandu: swing, jazzowe standardy i saksofon solo.;sob;18:00;0;Rynek w Rzeszowie;0.5;80
+3;Saksofon i elektronika;koncert;Koncert saksofonu z elektroniką na żywo. Improwizacja, jazz i ambient.;nd;19:00;55;Klub Strefa Dźwięku;2.0;20
+4;Jam session w klubie;koncert;Otwarta jam session dla muzyków. Standardy jazzowe, improwizacja i wspólne granie do późna.;nd;21:00;10;Klub Muzyczny 3 Maja;1.0;25
+5;Gala jazzowa w Łańcucie;koncert;Gala jazzowa z gwiazdą wieczoru. Koncert big bandu i kwartetu w sali balowej.;sob;19:00;150;Zamek w Łańcucie;17.0;60
+6;Rock w hali;koncert;Koncert zespołów rockowych: gitary, perkusja i mocne brzmienie.;sob;20:00;70;Hala Podpromie;4.0;90
+7;Stand-up: nowy materiał;kabaret;Wieczór stand-upu: trzech komików i nowy materiał.;sob;21:00;45;Klub Kwadrat Rzeszów;1.5;75
+8;Poranny bieg w parku;sport;Bieg na 5 km w parku dla każdego. Pomiar czasu i ciepła herbata na mecie.;nd;09:00;0;Park Kultury i Wypoczynku Bulwary;3.0;50
+9;Warsztaty ceramiki;warsztaty;Warsztaty lepienia z gliny dla początkujących. Wszystkie materiały na miejscu.;nd;12:00;90;Pracownia Gliniana Zalesie;6.0;30
+10;Krótkie metraże;kino;Seans filmów krótkometrażowych i rozmowa z twórcami.;sob;17:00;20;Kino Zorza;2.0;40
